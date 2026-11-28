@@ -2,6 +2,10 @@
 
 # CWE-Cover 2.0 — triagem de segurança, mapeamento CWE e pacote de evidências
 
+<!-- vercel-demo:start -->
+<p align="center"><a href="https://cwe-cover.vercel.app"><img src="https://img.shields.io/badge/Abrir_o_site-cwe--cover.vercel.app-22D3EE?logo=vercel&logoColor=white&labelColor=0B1220" alt="Abrir o site cwe-cover.vercel.app"></a></p>
+<!-- vercel-demo:end -->
+
 Suíte de **segurança defensiva e bug bounty** da CyberHuntLab. O núcleo é uma CLI em **Python** (`cwe_discover.py`) que exige **autorização explícita** e, opcionalmente, um arquivo de **escopo**. Ela faz reconhecimento, aplica regras declarativas, classifica os achados por **MITRE CWE** e passa cada um por **agentes** de mapeamento, falso positivo e impacto antes de gerar o relatório e um **pacote ZIP de evidências**. O repositório inclui também o **Cyber Hunter Engine** (17 motores nativos, sem scanners externos) e um **painel web** (React + Express) com campanhas, licenças e administração.
 
 ## Recursos
